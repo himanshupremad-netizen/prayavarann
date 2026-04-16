@@ -1,0 +1,62 @@
+<div id="header"></div>
+
+
+<div class="about-us">
+
+</div>
+<div class="about1">
+    <h3>Vision</h3>
+    <p>Our vision is to build a cleaner, greener, and climate-resilient India where <br>environmental sustainability,
+        responsible
+        development, and community <br>participation work together to protect our planet for future generations.</p>
+
+
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-6 mt-5">
+            <div>
+                <img src="image/1767980209_69613cb1b0ac0.webp" alt="" class="img-fluid">
+            </div>
+
+        </div>
+        <div class="col-md-6 vision-1">
+            <h1 class="fw-900"> Vision</h1>
+           <p>Our vision is to achieve Net Zero Carbon by 2070, ensuring a balanced relationship between human development
+            and the natural environment. Net zero carbon means reducing greenhouse gas emissions to the lowest possible
+            level and offsetting the remaining emissions through sustainable solutions such as afforestation, renewable
+            energy, and climate-smart practices.</p>
+
+            <p>This vision reflects our commitment to combating climate change, protecting ecosystems, and promoting
+            sustainable growth. By encouraging clean energy adoption, forest conservation, responsible resource use, and
+            community-driven climate action, we aim to significantly reduce our carbon footprint.</p>
+
+           <p>Achieving Net Zero Carbon by 2070 requires collective effort from governments, institutions, communities,
+            and individuals. Through awareness, innovation, and long-term environmental stewardship, we strive to build
+            a cleaner, greener, and more resilient planet for future generations.</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<div id="footer"></div>
+<script>
+    // header load
+    fetch('components/header.html')
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById('header').innerHTML = data;
+        });
+
+    // footer load
+    fetch('components/footer.html')
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById('footer').innerHTML = data;
+        });
+</script>
